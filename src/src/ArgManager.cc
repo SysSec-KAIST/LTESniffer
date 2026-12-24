@@ -162,6 +162,7 @@ void ArgManager::parseArgs(Args& args, int argc, char **argv) {
         break;
       case 'C':
         args.cell_search = true;
+        break;
       case 'm':
         args.sniffer_mode = static_cast<uint32_t>(strtoul(argv[optind], nullptr, 0));
         break;
